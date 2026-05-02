@@ -1,0 +1,570 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>base</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20260503001756AME2K9</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20260503001756TNH4HZ</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>4.0.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>Documento sin título</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>base</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1777753720340</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>36be52da-7b4a-4117-96a2-f9be75f2161c</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Página nueva</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Página nueva</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>36be52da-7b4a-4117-96a2-f9be75f2161c</odePageId>
+      <odeBlockId>block-1777753854751-41dvxroq2</odeBlockId>
+      <blockName>Eco-Diseño: Geometría y Mensaje</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>36be52da-7b4a-4117-96a2-f9be75f2161c</odePageId>
+          <odeBlockId>block-1777753854751-41dvxroq2</odeBlockId>
+          <odeIdeviceId>idevice-1777753854749-skb2jr1hk</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Esta SdA busca que el alumnado comprenda la presencia de la geometría en la naturaleza y el arte, aplicándola a la creación de productos de diseño sostenible y comunicación visual digital.</p>
+<p>Etapa y Nivel: 1º de Educación Secundaria Obligatoria (ESO).<br />Áreas implicadas: Educación Plástica, Visual y Audiovisual.<br />Agrupamientos y organización:</p>
+<p>Individual: Reflexión inicial y bocetos.<br />Parejas: Investigación y creación de la infografía interactiva.<br />Grupos cooperativos (4 personas): Producción del vídeo final.<br />Espacio: Aula ordinaria, aula de informática y patio del centro (observación del entorno).<br />Temporalización: 9 sesiones (3 semanas aproximadamente).<br />Productos Finales:</p>
+<p>Infografía interactiva (Genially/Canva): "La Geometría en mi entorno". Deberá incluir puntos interactivos con definiciones de trazados geométricos encontrados en la naturaleza.<br />Vídeo (Stop-Motion o Edición): "Metamorfosis de la forma". Un vídeo corto que muestre el proceso de construcción de una estructura geométrica reciclada.<br />Herramientas Tecnológicas: eXelearning (guía), Canva/Genially (infografía), Stop Motion Studio o CapCut (vídeo), Google Classroom/Drive (entrega).</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777753854749-skb2jr1hk","textInfoDurationInput":"","textInfoDurationTextInput":"Eco-Diseño","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Esta SdA busca que el alumnado comprenda la presencia de la geometría en la naturaleza y el arte, aplicándola a la creación de productos de diseño sostenible y comunicación visual digital.</p>\n<p>Etapa y Nivel: 1º de Educación Secundaria Obligatoria (ESO).<br />Áreas implicadas: Educación Plástica, Visual y Audiovisual.<br />Agrupamientos y organización:</p>\n<p>Individual: Reflexión inicial y bocetos.<br />Parejas: Investigación y creación de la infografía interactiva.<br />Grupos cooperativos (4 personas): Producción del vídeo final.<br />Espacio: Aula ordinaria, aula de informática y patio del centro (observación del entorno).<br />Temporalización: 9 sesiones (3 semanas aproximadamente).<br />Productos Finales:</p>\n<p>Infografía interactiva (Genially/Canva): \"La Geometría en mi entorno\". Deberá incluir puntos interactivos con definiciones de trazados geométricos encontrados en la naturaleza.<br />Vídeo (Stop-Motion o Edición): \"Metamorfosis de la forma\". Un vídeo corto que muestre el proceso de construcción de una estructura geométrica reciclada.<br />Herramientas Tecnológicas: eXelearning (guía), Canva/Genially (infografía), Stop Motion Studio o CapCut (vídeo), Google Classroom/Drive (entrega).</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1777754065357-dakclyppy</odePageId>
+  <odeParentPageId>36be52da-7b4a-4117-96a2-f9be75f2161c</odeParentPageId>
+  <pageName>Intención educativa</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Intención educativa</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1777754065357-dakclyppy</odePageId>
+      <odeBlockId>block-1777755105422-vyta12ky1</odeBlockId>
+      <blockName>Intención educativa</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1777754065357-dakclyppy</odePageId>
+          <odeBlockId>block-1777755105422-vyta12ky1</odeBlockId>
+          <odeIdeviceId>idevice-1777755105420-mztj1ttit</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>Justificación: </strong>El alumnado suele percibir la geometría como algo abstracto y árido. Esta SdA conecta el dibujo técnico básico con la realidad biológica y el diseño moderno, fomentando la conciencia ecológica mediante el uso de materiales reciclados.<br />Impacto esperado: Mejora de la competencia digital y la sensibilidad estética, además de concienciar sobre el consumo responsable.<br />Relación con ODS y Retos del S. XXI:</p>
+<p><strong>ODS 12: </strong>Producción y consumo responsables (uso de materiales reutilizados).<br /><strong>ODS 15: </strong>Vida de ecosistemas terrestres (observación y respeto por la naturaleza).</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777755105420-mztj1ttit","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>Justificación: </strong>El alumnado suele percibir la geometría como algo abstracto y árido. Esta SdA conecta el dibujo técnico básico con la realidad biológica y el diseño moderno, fomentando la conciencia ecológica mediante el uso de materiales reciclados.<br />Impacto esperado: Mejora de la competencia digital y la sensibilidad estética, además de concienciar sobre el consumo responsable.<br />Relación con ODS y Retos del S. XXI:</p>\n<p><strong>ODS 12: </strong>Producción y consumo responsables (uso de materiales reutilizados).<br /><strong>ODS 15: </strong>Vida de ecosistemas terrestres (observación y respeto por la naturaleza).</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1777754074783-29yesiaap</odePageId>
+  <odeParentPageId>36be52da-7b4a-4117-96a2-f9be75f2161c</odeParentPageId>
+  <pageName>Elementos curriculares</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Elementos curriculares</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1777754074783-29yesiaap</odePageId>
+      <odeBlockId>block-1777755230038-rbd1l9162</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1777754074783-29yesiaap</odePageId>
+          <odeBlockId>block-1777755230038-rbd1l9162</odeBlockId>
+          <odeIdeviceId>idevice-1777755230036-r2k39ifwv</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>Elementos Curriculares</strong></p>
+<table>
+<thead>
+<tr>
+<td>
+<p><strong>Elemento</strong></p>
+</td>
+<td>
+<p><strong>Descripción</strong></p>
+</td>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<p><strong>Competencias Clave</strong></p>
+</td>
+<td>
+<p><strong>STEM</strong> (pensamiento científico), <strong>CD</strong> (competencia digital), <strong>CCEC</strong> (conciencia y expresión culturales).</p>
+</td>
+</tr>
+<tr>
+<td>
+<p><strong>Competencias Específicas</strong></p>
+</td>
+<td>
+<p><strong>CE 2:</strong> Expresar ideas y sentimientos mediante el uso de lenguajes artísticos y tecnológicos. <strong>CE 3:</strong> Analizar mensajes visuales en diferentes formatos.</p>
+</td>
+</tr>
+<tr>
+<td>
+<p><strong>Saberes Básicos</strong></p>
+</td>
+<td>
+<p>Elementos del lenguaje visual (forma, color, textura). Trazados geométricos básicos. Herramientas digitales de creación.</p>
+</td>
+</tr>
+<tr>
+<td>
+<p><strong>Criterios de Evaluación</strong></p>
+</td>
+<td>
+<p>1. Identificar formas geométricas en el entorno natural.</p>
+<p>2. Utilizar herramientas digitales para crear composiciones equilibradas.</p>
+<p>3. Colaborar en la creación de productos audiovisuales.</p>
+</td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777755230036-r2k39ifwv","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>Elementos Curriculares</strong></p>\n<table>\n<thead>\n<tr>\n<td>\n<p><strong>Elemento</strong></p>\n</td>\n<td>\n<p><strong>Descripción</strong></p>\n</td>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>\n<p><strong>Competencias Clave</strong></p>\n</td>\n<td>\n<p><strong>STEM</strong> (pensamiento científico), <strong>CD</strong> (competencia digital), <strong>CCEC</strong> (conciencia y expresión culturales).</p>\n</td>\n</tr>\n<tr>\n<td>\n<p><strong>Competencias Específicas</strong></p>\n</td>\n<td>\n<p><strong>CE 2:</strong> Expresar ideas y sentimientos mediante el uso de lenguajes artísticos y tecnológicos. <strong>CE 3:</strong> Analizar mensajes visuales en diferentes formatos.</p>\n</td>\n</tr>\n<tr>\n<td>\n<p><strong>Saberes Básicos</strong></p>\n</td>\n<td>\n<p>Elementos del lenguaje visual (forma, color, textura). Trazados geométricos básicos. Herramientas digitales de creación.</p>\n</td>\n</tr>\n<tr>\n<td>\n<p><strong>Criterios de Evaluación</strong></p>\n</td>\n<td>\n<p>1. Identificar formas geométricas en el entorno natural.</p>\n<p>2. Utilizar herramientas digitales para crear composiciones equilibradas.</p>\n<p>3. Colaborar en la creación de productos audiovisuales.</p>\n</td>\n</tr>\n</tbody>\n</table>\n<p> </p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1777754082181-gn8np9l1x</odePageId>
+  <odeParentPageId>36be52da-7b4a-4117-96a2-f9be75f2161c</odeParentPageId>
+  <pageName>Metodologías activas</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Metodologías activas</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1777754082181-gn8np9l1x</odePageId>
+      <odeBlockId>block-1777755428308-8gmd1c22j</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1777754082181-gn8np9l1x</odePageId>
+          <odeBlockId>block-1777755428308-8gmd1c22j</odeBlockId>
+          <odeIdeviceId>idevice-1777755428307-ulvkc01rp</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Se utilizará el <strong>Aprendizaje Basado en Proyectos (ABP)</strong> en combinación con el <strong>Flipped Classroom (Aula Invertida)</strong>.</p>
+<ul>
+<li><em>Flipped Classroom:</em> Los alumnos visualizarán vídeos cortos sobre trazados geométricos en casa para dedicar el tiempo de clase a la experimentación técnica y creativa.</li>
+</ul>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777755428307-ulvkc01rp","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Se utilizará el <strong>Aprendizaje Basado en Proyectos (ABP)</strong> en combinación con el <strong>Flipped Classroom (Aula Invertida)</strong>.</p>\n<ul>\n<li><em>Flipped Classroom:</em> Los alumnos visualizarán vídeos cortos sobre trazados geométricos en casa para dedicar el tiempo de clase a la experimentación técnica y creativa.</li>\n</ul>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1777754091144-na2y1uoxu</odePageId>
+  <odeParentPageId>36be52da-7b4a-4117-96a2-f9be75f2161c</odeParentPageId>
+  <pageName>Vinculación con proyectos</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Vinculación con proyectos</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1777754091144-na2y1uoxu</odePageId>
+      <odeBlockId>block-1777755533342-ajsi803n2</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1777754091144-na2y1uoxu</odePageId>
+          <odeBlockId>block-1777755533342-ajsi803n2</odeBlockId>
+          <odeIdeviceId>idevice-1777755533340-033fysx98</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <ul>
+<li><strong>PLEI (Plan de Lectura):</strong> Lectura y análisis de textos sobre la "Proporción Áurea" y el arte en la naturaleza.</li>
+<li><strong>PAD (Plan de Atención a la Diversidad):</strong> Uso de materiales visuales adaptados, subtitulación en vídeos y apoyo en agrupamientos heterogéneos para garantizar el Diseño Universal para el Aprendizaje (DUA).</li>
+<li><strong>PDC (Plan Digital de Centro):</strong> Integración de herramientas de autor (eXelearning) y software de edición creativa.</li>
+</ul>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777755533340-033fysx98","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<ul>\n<li><strong>PLEI (Plan de Lectura):</strong> Lectura y análisis de textos sobre la \"Proporción Áurea\" y el arte en la naturaleza.</li>\n<li><strong>PAD (Plan de Atención a la Diversidad):</strong> Uso de materiales visuales adaptados, subtitulación en vídeos y apoyo en agrupamientos heterogéneos para garantizar el Diseño Universal para el Aprendizaje (DUA).</li>\n<li><strong>PDC (Plan Digital de Centro):</strong> Integración de herramientas de autor (eXelearning) y software de edición creativa.</li>\n</ul>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1777754098532-q173pbp5l</odePageId>
+  <odeParentPageId>36be52da-7b4a-4117-96a2-f9be75f2161c</odeParentPageId>
+  <pageName>Actividades complementarias</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Actividades complementarias</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1777754098532-q173pbp5l</odePageId>
+      <odeBlockId>block-1777755644605-8dqru91zh</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1777754098532-q173pbp5l</odePageId>
+          <odeBlockId>block-1777755644605-8dqru91zh</odeBlockId>
+          <odeIdeviceId>idevice-1777755644603-ld0b6gm3z</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <ul>
+<li><strong>Safari Fotográfico:</strong> Salida al entorno cercano del centro o al Jardín Botánico Atlántico de Gijón para fotografiar formas geométricas en hojas, flores o mobiliario urbano para la posterior infografía.</li>
+</ul>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777755644603-ld0b6gm3z","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<ul>\n<li><strong>Safari Fotográfico:</strong> Salida al entorno cercano del centro o al Jardín Botánico Atlántico de Gijón para fotografiar formas geométricas en hojas, flores o mobiliario urbano para la posterior infografía.</li>\n</ul>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1777754108200-twkthgrty</odePageId>
+  <odeParentPageId>36be52da-7b4a-4117-96a2-f9be75f2161c</odeParentPageId>
+  <pageName>Atribución y descarga</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Atribución y descarga</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1777754108200-twkthgrty</odePageId>
+      <odeBlockId>block-1777759488439-i2j7pdbmv</odeBlockId>
+      <blockName>Descargar el archivo fuente</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1777754108200-twkthgrty</odePageId>
+          <odeBlockId>block-1777759488439-i2j7pdbmv</odeBlockId>
+          <odeIdeviceId>idevice-1777759488438-2i7ll6y50</odeIdeviceId>
+          <odeIdeviceTypeName>download-source-file</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-download-package-instructions"><table class="exe-table exe-package-info" style="width: 44.0073%; height: 164px;"><caption></caption>
+<tbody>
+<tr style="height: 41px;">
+<th style="width: 25.104%; height: 41px;">Título</th>
+<td class="mceNonEditable exe-prop-locked">Geometría y Mensaje Visual</td>
+</tr>
+<tr style="height: 41px;">
+<th style="width: 25.104%; height: 41px;">Descripción</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-description">-</span></td>
+</tr>
+<tr style="height: 41px;">
+<th style="width: 25.104%; height: 41px;">Autoría</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-author">-</span></td>
+</tr>
+<tr style="height: 41px;">
+<th style="width: 25.104%; height: 41px;">Licencia</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-license">creative commons: attribution - share alike 4.0</span></td>
+</tr>
+</tbody>
+</table>
+<p style="text-align: center;">Este contenido fue creado con <a href="https://exelearning.net/">eXeLearning</a>, el editor libre y de fuente abierta diseñado para crear recursos educativos.</p></div><p class="exe-download-package-link"><a download="exe-package:elp-name" href="exe-package:elp" style="background-color:#107275;color:#ffffff;">Descargar el archivo .elpx</a></p>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
